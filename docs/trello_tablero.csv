@@ -1,0 +1,18 @@
+Lista,Tarjeta,Descripción,Etiqueta
+Terminado,Fase 1 - Contexto e idea,"Problema: pymes sin control ni evidencia de entregas. Solución: Modo Guardián",Documentación
+Terminado,Fase 2 - Arquitectura,"MVVM en Android + 2 microservicios + MySQL + API externa",Documentación
+Terminado,Fase 3 - Base de datos,"Modelo ER, 01_schema.sql, 02_datos_prueba.sql, una base por servicio",BD
+Terminado,Fase 4a - ms-usuarios,"Registro, login JWT, recuperación por código, perfil, 4 roles, BCrypt",Backend
+Terminado,Fase 4b - ms-operaciones,"CRUD clientes/pedidos/entregas, reglas de estado, @PreAuthorize por rol",Backend
+Terminado,Fase 5 - Endpoints y Postman,"Colección de 45 peticiones con tests automáticos; Newman 45/45",Pruebas
+Terminado,Fase 6 - Frontend móvil,"14 pantallas Compose, Material 3, logotipo, tema claro/oscuro, animaciones",Android
+Terminado,Fase 7 - Retrofit + backend,"UsuariosApi, OperacionesApi, interceptor JWT, manejo de errores HTTP",Android
+Terminado,Fase 8 - API externa,"mindicador.cl con repositorio y tabla Room propios, estados de carga/error/vacío",Android
+Terminado,Fase 9 - Room y recursos nativos,"4 tablas Room offline-first; cámara + GPS con manejo de permisos",Android
+Terminado,Fase 10 - Pruebas unitarias,"82 pruebas Android (96,8% líneas) + 27 backend",Pruebas
+Terminado,Fase 11 - Verificación integral,"Backend con MariaDB real + prueba de contrato app/backend/API externa",Pruebas
+Terminado,Fase 12 - APK firmado,"JKS RSA 2048, signingConfigs con keystore.properties fuera de Git, R8",DevOps
+Terminado,Fase 13 - README y documentación,"README, pauta de cumplimiento, guía GitHub/Trello",Documentación
+En revisión,Prueba en dispositivo físico,"Instalar el APK, recorrer las funciones con los 4 roles y tomar capturas",Pruebas
+Backlog,Mejora: correo real de recuperación,"Integrar SMTP (spring-boot-starter-mail) y poner RECOVERY_EXPOSE_CODE=false",Backend
+Backlog,Mejora: API Gateway,"Spring Cloud Gateway como punto único de entrada",Backend

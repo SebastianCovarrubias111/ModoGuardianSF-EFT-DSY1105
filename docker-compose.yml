@@ -1,0 +1,19 @@
+# Levanta MySQL 8 con los scripts del proyecto (opcional: también puedes usar XAMPP/MySQL Workbench).
+# Uso: docker compose up -d
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: modoguardian-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-cambiar_esto}
+      MYSQL_USER: modoguardian
+      MYSQL_PASSWORD: ${DB_PASSWORD:-mg_local_2026}
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./database/01_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./database/02_datos_prueba.sql:/docker-entrypoint-initdb.d/02_datos_prueba.sql:ro
+      - ./database/00_usuario_mysql.sql:/docker-entrypoint-initdb.d/03_usuario.sql:ro
+      - mysql_data:/var/lib/mysql
+volumes:
+  mysql_data:
