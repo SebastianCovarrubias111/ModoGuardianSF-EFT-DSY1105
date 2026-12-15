@@ -1,0 +1,36 @@
+Pruebas unitarias Android (./gradlew jacocoTestReport) - Modo Guardián
+
+RedTest                          tests=  5  fallos=0
+ModelosTest                      tests=  6  fallos=0
+ValidadoresTest                  tests=  8  fallos=0
+AuthRepositoryTest               tests=  6  fallos=0
+BaseRepositoryTest               tests=  2  fallos=0
+ClienteRepositoryTest            tests=  5  fallos=0
+EntregaRepositoryTest            tests=  3  fallos=0
+IndicadoresRepositoryTest        tests=  4  fallos=0
+PedidoRepositoryTest             tests=  3  fallos=0
+UsuarioRepositoryTest            tests=  2  fallos=0
+FormatosTest                     tests=  5  fallos=0
+ClienteFormViewModelTest         tests=  2  fallos=0
+ClientesViewModelTest            tests=  3  fallos=0
+EntregasViewModelTest            tests=  1  fallos=0
+HomeViewModelTest                tests=  1  fallos=0
+IndicadoresViewModelTest         tests=  3  fallos=0
+LoginViewModelTest               tests=  3  fallos=0
+PedidoFormViewModelTest          tests=  2  fallos=0
+PedidosViewModelTest             tests=  2  fallos=0
+PerfilYSesionViewModelTest       tests=  3  fallos=0
+RecuperarViewModelTest           tests=  2  fallos=0
+RegistrarEntregaViewModelTest    tests=  4  fallos=0
+RegistroViewModelTest            tests=  4  fallos=0
+UsuariosViewModelTest            tests=  3  fallos=0
+
+TOTAL: 82 pruebas, 0 fallos
+
+Cobertura JaCoCo (lógica: domain, data, repository, viewmodel, utils):
+  INSTRUCTION   93.0%  (9904/10650)
+  BRANCH        83.3%  (383/460)
+  LINE          96.8%  (897/927)
+  COMPLEXITY    80.5%  (712/885)
+  METHOD        84.8%  (553/652)
+  CLASS         97.5%  (157/161)
